@@ -1,9 +1,9 @@
 # Hi 👋, I'm Toya Chaudhary
 ### A passionate web developer from Nepal 🇳🇵
 
-- 🎯 Focused on becoming a well-rounded full-stack engineer with strong fundamentals in both frontend and backend**
-- 📚 Currently deepening my expertise in modern full-stack technologies — React and cloud deployment**
-- 💼 Actively seeking developer internships or entry-level roles where I can contribute and grow professionally**
+- 🎯 Focused on becoming a well-rounded full-stack engineer with strong fundamentals in both frontend and backend
+- 📚 Currently deepening my expertise in modern full-stack technologies like React and cloud deployment
+- 💼 Actively seeking developer internships or entry-level roles where I can contribute and grow professionally
 
 ---
 
