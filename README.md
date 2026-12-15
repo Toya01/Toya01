@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/header.svg?v=3" alt="Toya Chaudhary, web developer from Nepal" width="100%">
+<img src="assets/header-blue.svg" alt="Toya Chaudhary, web developer from Nepal" width="100%">
 
 <a href="https://www.linkedin.com/in/toya-chaudhary-42617435a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Toya_Chaudhary-3b82f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=08122b"></a>
 <a href="https://github.com/Toya01"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Toya01-3b82f6?style=for-the-badge&logo=github&logoColor=white&labelColor=08122b"></a>
 <a href="mailto:ritikbyanjankar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-3b82f6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=08122b"></a>
 
-<img src="assets/divider.svg?v=3" alt="" width="100%">
+<img src="assets/divider-blue.svg" alt="" width="100%">
 
 </div>
 
@@ -21,7 +21,7 @@ I'm working toward becoming a well-rounded full-stack engineer with strong funda
 - 💼 **Looking for:** a team where I can contribute, learn and grow
 - 🌏 **Based in:** Nepal
 
-<img src="assets/divider.svg?v=3" alt="" width="100%">
+<img src="assets/divider-blue.svg" alt="" width="100%">
 
 ## Tech stack
 
@@ -64,7 +64,7 @@ I'm working toward becoming a well-rounded full-stack engineer with strong funda
 | **Cloud / DevOps** | AWS · Azure · Firebase · Docker · Linux |
 | **Other** | Figma · Arduino · Unity |
 
-<img src="assets/divider.svg?v=3" alt="" width="100%">
+<img src="assets/divider-blue.svg" alt="" width="100%">
 
 ## GitHub stats
 
@@ -77,5 +77,5 @@ I'm working toward becoming a well-rounded full-stack engineer with strong funda
 </p>
 
 <div align="center">
-<img src="assets/footer.svg?v=3" alt="Let's build something worth using." width="100%">
+<img src="assets/footer-blue.svg" alt="Let's build something worth using." width="100%">
 </div>
