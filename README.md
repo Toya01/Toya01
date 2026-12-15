@@ -2,9 +2,9 @@
 
 <img src="assets/header.svg" alt="Toya Chaudhary, web developer from Nepal" width="100%">
 
-<a href="https://www.linkedin.com/in/toya-chaudhary-42617435a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Toya_Chaudhary-e8604f?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=120706"></a>
-<a href="https://github.com/Toya01"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Toya01-e8604f?style=for-the-badge&logo=github&logoColor=white&labelColor=120706"></a>
-<a href="mailto:ritikbyanjankar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-e8604f?style=for-the-badge&logo=gmail&logoColor=white&labelColor=120706"></a>
+<a href="https://www.linkedin.com/in/toya-chaudhary-42617435a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Toya_Chaudhary-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=060b1a"></a>
+<a href="https://github.com/Toya01"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Toya01-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=060b1a"></a>
+<a href="mailto:ritikbyanjankar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-38bdf8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=060b1a"></a>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
